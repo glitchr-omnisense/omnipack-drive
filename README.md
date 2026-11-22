@@ -1,4 +1,4 @@
-# omnibase/drive
+# omnipack/drive
 
 The drive application for the sites built on [omnisense/omnibase](https://github.com/glitchr-omnisense/omnibase):
 a site's own cloud of folders and files - who each folder is for, whom it is shared with by name,
@@ -17,12 +17,12 @@ own styles and Stimulus controllers.
 - `omnisense/omnibase` 7.0 or later (7.x), `omnibridge/symfony` 3.0 or later, `league/flysystem` 3 with `league/flysystem-bundle`
 - Symfony 7 or 8 (`config`, `console`, `dependency-injection`, `http-kernel`, `mime`, `security-bundle`, `string`)
 - Suggested: `google/apiclient` and `masbug/flysystem-google-drive-ext` (the files on the site's
-  Google Drive), `omnibase/admin` (the back office's Google Drive page), `ext-zip`, `ext-intl`
+  Google Drive), `omnipack/admin` (the back office's Google Drive page), `ext-zip`, `ext-intl`
 
 ## Installation
 
 ```bash
-composer require omnibase/drive
+composer require omnipack/drive
 ```
 
 ```php

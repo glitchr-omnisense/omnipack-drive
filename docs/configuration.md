@@ -47,4 +47,4 @@ Each option is also a container parameter (`%drive.default_audience%`...).
 | `Base\Drive\People\PeopleInterface` | `AccountPeople`: every account, one group | `#[AsAlias(PeopleInterface::class)]` on its class |
 | `Base\Drive\Tree\TreeInterface` | none: the back office offers no layout | `#[AsAlias(TreeInterface::class)]` on its class |
 | `Base\Drive\Audience\AudienceInterface` | readers, users, members, staff | any number, autoconfigured (`drive.audience`) |
-| `Base\Drive\Space\SpaceProviderInterface` | none: `drive.spaces_root/<name>` | any number, autoconfigured (`drive.space`), asked by priority - omnibase/estate's `Drive\EstateSpaces` |
+| `Base\Drive\Space\SpaceProviderInterface` | none: `drive.spaces_root/<name>` | any number, autoconfigured (`drive.space`), asked by priority - omnipack/estate's `Drive\EstateSpaces` |

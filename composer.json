@@ -1,5 +1,5 @@
 {
-    "name": "omnibase/drive",
+    "name": "omnipack/drive",
     "type": "symfony-bundle",
     "description": "The drive application for omnibase: a site's own cloud of folders and files - who each folder is for, sharing by name, workspaces with their tasks, search, previews, zips, download counts - on the site's storage or its Google Drive",
     "keywords": [
@@ -52,10 +52,13 @@
         "phpunit/phpunit": "^11.0|^12.0",
         "symfony/clock": "^7.0|^8.0"
     },
+    "replace": {
+        "omnibase/drive": "self.version"
+    },
     "suggest": {
         "google/apiclient": "The documents on the site's Google Drive, connected from the back office",
         "masbug/flysystem-google-drive-ext": "The flysystem adapter the Google Drive storage goes through",
-        "omnibase/admin": "The back office's Google Drive page (/admin/drive)",
+        "omnipack/admin": "The back office's Google Drive page (/admin/drive)",
         "ext-zip": "A folder downloaded as one zip",
         "ext-intl": "A search that sets accents aside"
     },

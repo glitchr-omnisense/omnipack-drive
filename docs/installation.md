@@ -8,7 +8,7 @@ order: 10
 ## The bundle
 
 ```bash
-composer require omnibase/drive
+composer require omnipack/drive
 ```
 
 ```php
@@ -39,7 +39,7 @@ The page's path is the site's: the key `app.share` of `config/routes_paths.yaml`
 localized route paths), which the bundle's controller requires. Its routes are named `app_share`
 (GET: a folder, a file, `?preview`, `?download`, `?zip`, `?q`) and `app_share_manage` (POST: the
 team's actions and a workspace's). The back office's Google Drive page is `/admin/drive`
-(`app_admin_drive`, with omnibase/admin and google/apiclient).
+(`app_admin_drive`, with omnipack/admin and google/apiclient).
 
 ```yaml
 # config/routes_paths.yaml

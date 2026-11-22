@@ -6,7 +6,7 @@ order: 50
 # Google Drive
 
 With `google/apiclient` and `masbug/flysystem-google-drive-ext` installed, the files may live in a
-folder of the site's Google Drive, connected from the back office (`/admin/drive`, omnibase/admin,
+folder of the site's Google Drive, connected from the back office (`/admin/drive`, omnipack/admin,
 `ROLE_ADMIN`):
 
 1. Google Cloud Console: enable the Google Drive API, create an OAuth client "Web application",

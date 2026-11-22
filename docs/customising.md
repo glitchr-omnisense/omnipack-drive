@@ -69,7 +69,7 @@ Where a person's space is - the folder a file shared with them on upload goes in
 `Base\Drive\Space\SpaceProviderInterface::spaceOf(User): ?string`, the path, the folder made if
 missing and shared with them; null for someone who is none of its people. Autoconfigured
 (`drive.space`), asked by priority (`#[AsTaggedItem(priority: ...)]`); nobody answering,
-`drive.spaces_root/<name>`. omnibase/estate's `Drive\EstateSpaces` answers for tenants
+`drive.spaces_root/<name>`. omnipack/estate's `Drive\EstateSpaces` answers for tenants
 (`Locataires/<name>`), owners under management (`Propriétaires/<name>`) and co-owners
 (`Indivisions/<ownership>`).
 

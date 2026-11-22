@@ -1,4 +1,4 @@
-# omnibase/drive
+# omnipack/drive
 
 A site's cloud (« le Partage », « Cloud » on the pages): an index of folders and files, as a web
 server's "Index of /", with a little more - who each folder is for, whom it is shared with by

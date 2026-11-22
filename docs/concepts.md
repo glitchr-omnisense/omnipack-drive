@@ -60,7 +60,7 @@ bring files (`FileShare::shareWith()`, `isSharedWith()`).
 
 A person's space is the folder their role gives them - a tenant's, an owner's, a partner's. Where
 it is, a bundle says (`Space\SpaceProviderInterface`, tagged `drive.space`: the first provider to
-answer wins - omnibase/estate's tenants, owners and co-owners); nobody answering, it is
+answer wins - omnipack/estate's tenants, owners and co-owners); nobody answering, it is
 `drive.spaces_root/<their name>`, the team's and theirs. `Space\Spaces::of()` makes it when
 missing, reuses it otherwise, and shares it with them, read only.
 
