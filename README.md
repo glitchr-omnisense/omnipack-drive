@@ -13,8 +13,9 @@ own styles and Stimulus controllers.
 
 ## Requirements
 
-- PHP 8.2+, `doctrine/orm` 2.15 or 3, `doctrine/doctrine-bundle`
-- `omnisense/omnibase` 7.0 or later (7.x), `omnibridge/symfony` 3.0 or later, `league/flysystem` 3 with `league/flysystem-bundle`
+- PHP 8.2+, and no Doctrine package: the persistence is the site's choice, `omnibridge/doctrine` (with `doctrine/orm`
+  and `doctrine/doctrine-bundle`) or `omnibridge/eloquent` (`omnibridge:schema:create`)
+- `omnisense/omnibase` 7.2 or later (7.x), `omnibridge/symfony` 3.2 or later, `league/flysystem` 3 with `league/flysystem-bundle`
 - Symfony 7 or 8 (`config`, `console`, `dependency-injection`, `http-kernel`, `mime`, `security-bundle`, `string`)
 - Suggested: `google/apiclient` and `masbug/flysystem-google-drive-ext` (the files on the site's
   Google Drive), `omnipack/admin` (the back office's Google Drive page), `ext-zip`, `ext-intl`

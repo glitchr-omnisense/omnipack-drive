@@ -25,6 +25,14 @@ return [
 is `@Drive`, its `translations/` add the `share.*` and `drive.admin.*` keys to the `messages`
 domain.
 
+## The persistence
+
+Since 2.2 the bundle requires no Doctrine package: the persistence is the site's choice. With
+`omnibridge/doctrine` (the site requires `doctrine/orm` and `doctrine/doctrine-bundle` itself), the tables come
+from a migration; with `omnibridge/eloquent`, from the entities' description - `bin/console omnibridge:schema:create`
+on an empty database, `bin/console omnibridge:schema:update --force` after an upgrade. The entities (`src/Entity`) are
+found by themselves on either.
+
 ## The routes
 
 ```yaml
